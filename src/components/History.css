@@ -1,0 +1,70 @@
+.history-container {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  max-width: 300px;
+}
+
+.dark .history-container {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.history-container h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.rolls-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.rolls-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.rolls-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.roll-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  animation: slideIn 0.3s ease-out;
+}
+
+.roll-number {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.roll-time {
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+.no-rolls {
+  font-style: italic;
+  opacity: 0.5;
+  text-align: center;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
